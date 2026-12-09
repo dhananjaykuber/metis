@@ -404,14 +404,6 @@ footer.wp-block-template-part {
 	opacity: 1;
 }
 
-/* metis-motion-blur: add to a Cover to blur its image sideways, like
-   movement; the text stays sharp. Shows on the site, not in the Editor.
-   Example: the Single with Sidebar template. */
-.wp-block-cover.metis-motion-blur img.wp-block-cover__image-background {
-	filter: url(#metis-motion-blur);
-	transform: scale(1.08);
-}
-
 /* --- Header and navigation ----------------------------------------------- */
 
 /* menu-and-icon: shows the menu icon before the "Menu" label on the

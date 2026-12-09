@@ -323,14 +323,6 @@ footer.wp-block-template-part {
 	opacity: 1;
 }
 
-/* metis-motion-blur: blurs a Cover's image sideways. The Editor has no
-   copy of the blur filter, so the image shows sharp here; the rule stays
-   so both files match. */
-.wp-block-cover.metis-motion-blur img.wp-block-cover__image-background {
-	filter: url(#metis-motion-blur);
-	transform: scale(1.08);
-}
-
 /* --- Header and navigation ----------------------------------------------- */
 
 /* menu-and-icon: shows the menu icon before the "Menu" label on the
